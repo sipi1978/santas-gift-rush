@@ -43,3 +43,7 @@ On phones, on-screen keys mirror the keyboard.
 5. Midnight Rooftop Adventure
 
 All art is drawn in code on a canvas, and all sound is synthesized with the Web Audio API (the music is the public-domain "Jingle Bells").
+
+## Credits
+
+Lettering uses [Bowlby One](https://fonts.google.com/specimen/Bowlby+One) by Vernon Adams, embedded in the page under the SIL Open Font License 1.1.
